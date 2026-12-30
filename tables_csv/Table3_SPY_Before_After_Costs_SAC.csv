@@ -1,0 +1,12 @@
+Panel,Configuration,Cost_Regime,Cost_bps,Daily_Turnover_Pct,PnL_Pct,Sharpe,Sortino,MaxDD_Pct
+Panel A: Reward Function Ablation,"SAC + Ordinal_D5 (Regime 1: Frictionless Gross Reward, kappa_train=0)",5 bps (After Costs),5.0,52.78,23.47,1.5,2.58,-11.48
+Panel A: Reward Function Ablation,SAC + Ordinal_D5 (Regime 2: Pure Linear Transaction-Cost Reward),5 bps (After Costs),5.0,12.12,1.44,0.2,0.29,-8.61
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Ordinal_D5,0 bps (Before Costs),0.0,12.07,12.75,2.05,2.77,-5.14
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Ordinal_D5,1 bp (Equity Standard),1.0,12.07,12.48,2.01,2.73,-5.15
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Ordinal_D5,5 bps (Stress Test),5.0,12.07,11.41,1.85,2.52,-5.19
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Raw,0 bps (Before Costs),0.0,12.37,6.7,0.68,0.99,-13.58
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Raw,1 bp (Equity Standard),1.0,12.37,6.43,0.66,0.96,-13.64
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Raw,5 bps (Stress Test),5.0,12.37,5.39,0.57,0.83,-13.88
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Tech,0 bps (Before Costs),0.0,13.91,-4.36,-0.44,-0.67,-12.08
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Tech,1 bp (Equity Standard),1.0,13.91,-4.62,-0.47,-0.71,-12.19
+Panel B: Before/After Costs (Regime 3 Risk-Aware Composite Reward),SAC + Tech,5 bps (Stress Test),5.0,13.91,-5.67,-0.59,-0.9,-12.66

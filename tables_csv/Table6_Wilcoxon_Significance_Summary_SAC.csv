@@ -1,0 +1,6 @@
+Evaluated_Method,Mean_PnL_Pct,Median_PnL_Pct,Mean_Sharpe,Median_Sharpe,Mean_MaxDD_Pct,Profitable_Assets,Win_Rate_vs_Raw_Tech,Wilcoxon_p_vs_Raw_Tech
+Buy & Hold (Market Benchmark),-11.16,-9.75,-0.32,-0.54,-30.09,7/20 (35%),45% / 45%,0.55084 / 0.26084
+SAC + Raw Prices (R^61),-6.39,-2.67,-0.32,-0.18,-18.86,5/20 (25%),-- / 50%,1.00000 / 0.28530
+SAC + Technical Indicators (R^5),-7.85,-5.72,-0.54,-0.61,-13.93,3/20 (15%),50% / --,0.72706 / 1.00000
+SAC + Ordinal Pattern-Based D=5 (Single Seed),3.43,3.24,0.46,0.5,-7.36,13/20 (65%),70% / 80%,0.00534 / 0.00084
+"SAC + Ordinal Pattern-Based D=5 (5 Seeds, Causal IS)",3.7,3.23,0.51,0.5,-7.35,14/20 (70%),70% / 80%,0.00365 / 0.00051

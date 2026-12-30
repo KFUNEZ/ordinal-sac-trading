@@ -1,0 +1,5 @@
+Walk_Forward_Cut,Market_Regime,SAC_Ordinal_D5_Net_PnL_Pct,SAC_Ordinal_D5_Sharpe,SAC_Ordinal_D5_Sortino,SAC_Ordinal_D5_MaxDD_Pct
+Train->2020 / Test 2021,2021 Post-COVID Bull,5.05,1.0,1.43,-3.09
+Train->2021 / Test 2022,2022 Rate-Hike Bear,3.56,0.43,0.66,-7.9
+Train->2022 / Test 2023,2023 AI Recovery,4.03,1.34,2.16,-1.24
+Train->2023 / Test 2024,2024 Secular Expansion,3.1,0.97,1.21,-2.4
